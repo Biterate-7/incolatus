@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog - My Blog</title>
+  <meta name="description" content="Browse all blog posts on my personal site." />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo"><a href="index.html">MyBlog</a></div>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Blog</h1>
+    <section class="posts">
+      <div class="post-card">
+        <h3><a href="posts/post1.html">First Post</a></h3>
+        <p class="date">March 5, 2026</p>
+        <p>Short excerpt for the first post to entice readers to click through.</p>
+        <a href="posts/post1.html">Read More →</a>
+      </div>
+      <!-- Additional cards can be added here -->
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 My Blog. All rights reserved.
+  </footer>
+</body>
+</html>

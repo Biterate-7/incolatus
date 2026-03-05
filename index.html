@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Blog</title>
+  <meta name="description" content="Welcome to my personal blog where I share ideas about technology and life." />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo"><a href="index.html">MyBlog</a></div>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <header class="container">
+    <h1 class="hero-title">Welcome to My Blog</h1>
+    <p class="hero-subtitle">Thoughts, tutorials, and stories</p>
+  </header>
+
+  <section class="bio container">
+    <p>Hi, I'm the author. I write about technology, life, and programming.</p>
+  </section>
+
+  <section class="featured container">
+    <div class="post-card">
+      <h3><a href="posts/post1.html">First Post</a></h3>
+      <p class="date">March 5, 2026</p>
+      <p>Excerpt of the first featured post...</p>
+    </div>
+    <div class="post-card">
+      <h3><a href="posts/post1.html">Second Post</a></h3>
+      <p class="date">March 4, 2026</p>
+      <p>Excerpt of the second featured post...</p>
+    </div>
+    <div class="post-card">
+      <h3><a href="posts/post1.html">Third Post</a></h3>
+      <p class="date">March 3, 2026</p>
+      <p>Excerpt of the third featured post...</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 My Blog. All rights reserved.
+  </footer>
+</body>
+</html>
